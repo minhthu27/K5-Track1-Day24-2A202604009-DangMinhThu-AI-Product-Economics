@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Đặng Minh Thu
+- Mã học viên: 2A202604009
+- Lớp: K5 · Track 1 (AI20K)
+- Sản phẩm AI: ChấmNhanh, trợ lý chấm bài viết tiếng Anh cho trung tâm ngoại ngữ, bán qua đối tác phân phối. "1 việc" là 1 bài viết 250–300 từ được chấm theo 4 tiêu chí kèm nhận xét.
+- Nguồn số liệu: Đề bài 2 · ChấmNhanh
 
 | Phần | Ở đâu |
 |---|---|
